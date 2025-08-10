@@ -1,0 +1,40 @@
+{
+  "name": "ScraperLog",
+  "type": "object",
+  "properties": {
+    "platform": {
+      "type": "string",
+      "enum": [
+        "youtube",
+        "dailymotion",
+        "twitch"
+      ],
+      "description": "Platform that was scraped"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "failed",
+        "running"
+      ],
+      "description": "Scraping status"
+    },
+    "videos_scraped": {
+      "type": "number",
+      "description": "Number of videos successfully scraped"
+    },
+    "error_message": {
+      "type": "string",
+      "description": "Error details if scraping failed"
+    },
+    "execution_time": {
+      "type": "number",
+      "description": "Scraping execution time in seconds"
+    }
+  },
+  "required": [
+    "platform",
+    "status"
+  ]
+}

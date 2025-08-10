@@ -1,0 +1,19 @@
+{
+  "name": "SystemSetting",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "description": "The setting key (e.g., cache_duration_minutes)",
+      "unique": true
+    },
+    "value": {
+      "type": "string",
+      "description": "The setting value"
+    }
+  },
+  "required": [
+    "key",
+    "value"
+  ]
+}

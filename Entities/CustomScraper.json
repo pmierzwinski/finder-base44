@@ -1,0 +1,78 @@
+{
+  "name": "CustomScraper",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Display name for the scraper"
+    },
+    "platform_key": {
+      "type": "string",
+      "description": "Unique key for this platform (e.g., 'vimeo', 'tiktok')"
+    },
+    "base_url": {
+      "type": "string",
+      "description": "Base URL for the platform"
+    },
+    "search_url_template": {
+      "type": "string",
+      "description": "URL template for searches, use {query} placeholder"
+    },
+    "selectors": {
+      "type": "object",
+      "description": "CSS selectors for scraping elements",
+      "properties": {
+        "video_container": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "thumbnail": {
+          "type": "string"
+        },
+        "video_url": {
+          "type": "string"
+        },
+        "view_count": {
+          "type": "string"
+        },
+        "duration": {
+          "type": "string"
+        },
+        "channel_name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    },
+    "color_scheme": {
+      "type": "object",
+      "description": "Color scheme for this platform",
+      "properties": {
+        "primary": {
+          "type": "string"
+        },
+        "secondary": {
+          "type": "string"
+        },
+        "background": {
+          "type": "string"
+        }
+      }
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether this scraper is active"
+    }
+  },
+  "required": [
+    "name",
+    "platform_key",
+    "base_url",
+    "selectors"
+  ]
+}
